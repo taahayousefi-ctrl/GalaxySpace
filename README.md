@@ -10,4 +10,4 @@ An open source Android private space project inspired by Xiaomi Second Space.
 - [ ] App isolation experiments
 - [ ] Work Profile integration
 
-Built with Kotlin and Jetpack Compose.
+Built with Kotlin and Jetpack Compose..
